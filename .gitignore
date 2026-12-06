@@ -5,3 +5,4 @@ uv.lock
 __pycache__/
 *.pyc
 chroma_data/
+applications/
