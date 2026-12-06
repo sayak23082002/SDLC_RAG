@@ -1,0 +1,20 @@
+﻿
+required_fields:
+  application_id: { type: string, value: MWCMS_REF }
+  application_version: { type: string, value: 1.0.0-reference }
+  rag_scope_id: { type: string, value: member_withdrawal_case_management }
+  document_id: { type: string }
+  title: { type: string }
+  knowledge_category:
+    type: string
+    allowed: [business_context, business_workflow, business_rules, evidence_workflow, solution_design, api_contracts, data_model, security, frontend_journeys, nonfunctional, acceptance, operations]
+  consumer_agents: { type: "array[string]" }
+  canonicality: { type: string, allowed: [canonical_curated, curated, supporting_curated] }
+  source_paths: { type: "array[string]" }
+  content_sha256: { type: string }
+
+recommended_fields:
+  module_id: { type: string }
+  version: { type: string }
+  source_status: { type: string }
+  sensitivity: { type: string }

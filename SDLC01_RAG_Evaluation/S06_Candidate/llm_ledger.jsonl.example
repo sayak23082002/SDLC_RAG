@@ -1,0 +1,1 @@
+{"stage": "sample_schema_only", "prompt_version": "<version>", "model": "<actual judge model>", "temperature": "<actual value>", "input_sha256": "<actual>", "output": "<raw output>", "timestamp": "<actual ISO8601>", "provider_request_id": "<if any>"}

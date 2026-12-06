@@ -1,0 +1,19 @@
+{
+  "dataset_version": "1.0",
+  "corpus_version": "70807c3d7f4780ceca5dfff385b71ee58b047586c42af4d7dcbebd950cec9456",
+  "application_id": "DIGITAL_WITHDRAWAL",
+  "rag_scope_id": "digital_withdrawal",
+  "default_top_k": 5,
+  "generation": {
+    "generator": {
+      "provider": "chatgpt_interactive",
+      "model": "GPT-6",
+      "temperature": "not_applicable_interactive"
+    },
+    "judges": [],
+    "prompt_versions": [],
+    "created": "2026-11-02"
+  },
+  "test_cases": [],
+  "status": "EMPTY_TEMPLATE_NOT_VALIDATED"
+}

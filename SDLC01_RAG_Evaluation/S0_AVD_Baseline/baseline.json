@@ -1,0 +1,14 @@
+{
+  "status": "source_baseline_prepared_live_index_unverified",
+  "manifest_sha256": "70807c3d7f4780ceca5dfff385b71ee58b047586c42af4d7dcbebd950cec9456",
+  "application_id": "DIGITAL_WITHDRAWAL",
+  "agent_id": "SDLC-01",
+  "document_count": 13,
+  "authorised_document_count": 10,
+  "prohibited_document_count": 3,
+  "passage_inventory_count": 208,
+  "embedding_model": "VERIFY_ON_AVD",
+  "chunking_config": "VERIFY_ON_AVD",
+  "source_files": "Original ZIP documents with AVD revised SDD and AVD YAML manifest",
+  "independent_judging": "PENDING (ChatGPT generator cannot independently judge itself)"
+}

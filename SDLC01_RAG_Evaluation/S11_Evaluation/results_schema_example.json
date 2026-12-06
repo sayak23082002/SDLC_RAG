@@ -1,0 +1,16 @@
+{
+  "status": "EXAMPLE_SCHEMA_NO_RESULTS",
+  "test_id": "<id>",
+  "agent_id": "SDLC-01",
+  "top_k": 5,
+  "retrieved": [
+    {
+      "rank": "<int>",
+      "passage_id": "<actual>",
+      "document_id": "<actual>",
+      "score": "<actual float>"
+    }
+  ],
+  "latency_ms": "<measured>",
+  "error": "<if any>"
+}

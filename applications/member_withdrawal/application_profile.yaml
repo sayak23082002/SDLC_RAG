@@ -1,0 +1,74 @@
+application_profile:
+  application_id: MWCMS_REF
+  application_name: Member Withdrawal Case Management System
+  application_version: 1.0.0-reference
+  reference_status: synthetic_reference_design_not_deployed
+  business_purpose: Tenant-scoped retirement member withdrawal case intake, review,
+    evidence collection and mock fulfilment using deterministic rules; no real financial
+    settlement.
+  business_capabilities:
+  - Member and account authentication and ownership
+  - Draft withdrawal case and eligibility checks
+  - Manual review and evidence request workflow
+  - Controlled supporting document upload and metadata
+  - Deterministic simulated fulfilment and reconciliation
+  - Tenant-scoped audit, reviewer queue and operational views
+  architecture_pattern: classical_two_tier_monolithic_web_application_plus_relational_database
+  architecture_summary: 'Tier 1: Java Spring Boot MVC and server-rendered browser
+    presentation plus deterministic business services in a single deployable application.
+    Tier 2: PostgreSQL transactional store. Evidence binaries reside in controlled
+    application-managed storage. No independent middle/service orchestration tier.'
+  technology_stack:
+  - Java 21
+  - Spring Boot MVC 3.x reference
+  - Server-rendered HTML templates + JavaScript validation
+  - PostgreSQL 16
+  - JDBC/JPA transactions
+  - Session authentication and role access control
+  - Private file storage and malware scan hook
+  major_interfaces:
+  - Browser over HTTPS to web/application tier
+  - Application tier over private SQL connection to PostgreSQL
+  - Application-managed private evidence storage
+  - No live banking or payment interfaces
+  business_roles:
+  - member
+  - delegated_member_operations_officer
+  - assigned_approver
+  - application_administrator
+  - auditor
+  security_context: Session-derived tenant and member; server-side authorisation on
+    each operation; anti-CSRF; no-self-approval; controlled evidence access; append-only
+    business audit and separate denied-access security logs.
+  deployment_context: Synthetic sandbox/reference deployment only. One logical application
+    tier and one relational database tier; no real-money execution.
+  repository_reference: ${MWCMS_REFERENCE_REPO_PATH}
+  sdd_reference: docs/Member_Withdrawal_System_Handbook.md
+  rag_scope_id: member_withdrawal_case_management
+  rag_source_types:
+  - Business context and workflow
+  - Functional validation and reference rules
+  - Classical application component and database architecture
+  - Role and tenant security
+  - UI journeys and reviewer screens
+  - Case interface contracts
+  - Data model, audit, simulated fulfilment
+  - Acceptance and test evidence
+  baseline_features:
+  - case_draft_and_submit
+  - account_eligibility_checks
+  - manual_approval
+  - document_upload
+  - mock_fulfilment
+  - audit
+  proposed_change_scenarios:
+  - optional_beneficiary_nomination
+  - mandatory_withdrawal_reason
+  - required_document_category
+  open_business_decisions:
+  - nomination_share_precision
+  - nomination_masking_and_retention
+  - draft_persistence_audit
+  - other_reason_length
+  - completion_report_fields
+  - reviewer_category_correction

@@ -1,0 +1,68 @@
+schema_version: '1.0'
+purpose: Bare-minimum prototype metadata for Digital Withdrawal application RAG.
+required_fields:
+  application_id:
+    type: string
+    value: DIGITAL_WITHDRAWAL
+    purpose: Application routing/control.
+  application_version:
+    type: string
+    value: release-baseline-2026-09-26
+    purpose: Current-state baseline.
+  rag_scope_id:
+    type: string
+    value: digital_withdrawal
+    purpose: Logical application RAG scope.
+  document_id:
+    type: string
+    purpose: Stable curated document identifier.
+  title:
+    type: string
+    purpose: Human-readable title.
+  knowledge_category:
+    type: string
+    purpose: Business/architecture/security/etc. retrieval filter.
+  consumer_agents:
+    type: array[string]
+    purpose: SDLC agents expected to retrieve this content.
+  canonicality:
+    type: string
+    allowed:
+    - canonical_curated
+    - curated
+    - supporting_curated
+    purpose: Evidence priority/authority.
+  source_paths:
+    type: array[string]
+    purpose: Original repository provenance.
+  content_sha256:
+    type: string
+    purpose: Integrity/version check for curated document.
+recommended_fields:
+  sensitivity:
+    type: string
+    default: synthetic_or_masked
+  synthetic_only:
+    type: boolean
+    default: true
+  ingestion_order:
+    type: integer
+  enabled:
+    type: boolean
+    default: true
+  version:
+    type: string
+    default: "1.0"
+  module_id:
+    type: string
+  expires_at:
+    type: string
+  supersedes_document_ids:
+    type: array[string]
+notes:
+- The Application Profile itself is loaded deterministically and is not required to
+  be embedded as a RAG document.
+- Change Requests are run-specific inputs and are not part of the permanent application
+  baseline.
+- Current ZIP16 tenant_id/collection controls can remain operational controls in addition
+  to this application metadata.

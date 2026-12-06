@@ -1,0 +1,14 @@
+{
+  "built_on": "2026-11-02",
+  "source": "user-provided archives + S0-S5 working files",
+  "corpus_version": "70807c3d7f4780ceca5dfff385b71ee58b047586c42af4d7dcbebd950cec9456",
+  "positive_candidates": 27,
+  "negative_candidates": 3,
+  "isolation_candidates": 3,
+  "human_gold_written": 0,
+  "independent_judge_runs": 0,
+  "live_avd_retrieval_runs": 0,
+  "reported_metrics": 0,
+  "known_deviation": "6 primary cases per document impossible for 27 positive cases / 10 docs",
+  "status": "complete handoff package; benchmark not yet approved"
+}

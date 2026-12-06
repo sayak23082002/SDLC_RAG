@@ -1,0 +1,609 @@
+{
+  "dataset_version": "1.0-provisional",
+  "corpus_version": "70807c3d7f4780ceca5dfff385b71ee58b047586c42af4d7dcbebd950cec9456",
+  "application_id": "DIGITAL_WITHDRAWAL",
+  "rag_scope_id": "digital_withdrawal",
+  "default_top_k": 5,
+  "generation": {
+    "generator": {
+      "provider": "ChatGPT interactive",
+      "model": "GPT-6",
+      "temperature": "not-configurable-in-chat"
+    },
+    "judges": [],
+    "prompt_versions": [
+      "gen_single_v1_adapted"
+    ],
+    "created": "2026-11-02",
+    "status": "source_only_provisional"
+  },
+  "validation_status": "NOT APPROVED: no independent judging; negatives not verified",
+  "test_cases": [
+    {
+      "test_id": "EVAL-SDLC01-MULTI-004",
+      "agent_id": "SDLC-01",
+      "query_type": "multi",
+      "split": "dev",
+      "group_id": "DW-KB-001::9c23bbdd",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "How do the stated product boundaries and end-to-end processing steps distinguish a demonstration from live payout?",
+      "query_style": "question",
+      "overlap": 0.0909,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-001::9c23bbdd",
+          "document_id": "DW-KB-001",
+          "heading_path": "Digital Withdrawal Business Context and Capabilities > Business boundary",
+          "grade": 2,
+          "must_contain": [
+            "zero real payment calls"
+          ],
+          "label_source": "source_unverified"
+        },
+        {
+          "passage_id": "DW-KB-001::1148cfdc",
+          "document_id": "DW-KB-001",
+          "heading_path": "Digital Withdrawal Business Context and Capabilities > Primary business outcome",
+          "grade": 2,
+          "must_contain": [
+            "11. mock-only execution;"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_multi_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-PARAPHRASE-004",
+      "agent_id": "SDLC-01",
+      "query_type": "paraphrase",
+      "split": "dev",
+      "group_id": "DW-KB-001::c71a8991",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Could the sandbox independently transfer money from genuine customer accounts?",
+      "query_style": "question",
+      "overlap": 0.25,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-001::c71a8991",
+          "document_id": "DW-KB-001",
+          "heading_path": "Digital Withdrawal Business Context and Capabilities > Purpose",
+          "grade": 3,
+          "must_contain": [
+            "production funds movement"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_paraphrase_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-SINGLE-004",
+      "agent_id": "SDLC-01",
+      "query_type": "single",
+      "split": "dev",
+      "group_id": "DW-KB-001::eadfd275",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Which current business capability deals with repeated submissions?",
+      "query_style": "question",
+      "overlap": 0.0,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-001::eadfd275",
+          "document_id": "DW-KB-001",
+          "heading_path": "Digital Withdrawal Business Context and Capabilities > Implemented capabilities",
+          "grade": 3,
+          "must_contain": [
+            "Duplicate-request signal handling"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_single_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-BROAD-001",
+      "agent_id": "SDLC-01",
+      "query_type": "broad",
+      "split": "dev",
+      "group_id": "DW-KB-002::0f62b565",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Walk through the main customer cash-out request process from submission to outcome.",
+      "query_style": "instruction",
+      "overlap": 0.1111,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-002::0f62b565",
+          "document_id": "DW-KB-002",
+          "heading_path": "Digital Withdrawal Business Workflow and State Model > End-to-end workflow",
+          "grade": 3,
+          "must_contain": [
+            "AG-09 Policy Route"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_broad_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-PARAPHRASE-002",
+      "agent_id": "SDLC-01",
+      "query_type": "paraphrase",
+      "split": "dev",
+      "group_id": "DW-KB-002::e3d3eab0",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "If someone cannot clear the identity checks but is otherwise eligible, what review path follows?",
+      "query_style": "question",
+      "overlap": 0.1818,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-002::e3d3eab0",
+          "document_id": "DW-KB-002",
+          "heading_path": "Digital Withdrawal Business Workflow and State Model > Deterministic policy routes",
+          "grade": 3,
+          "must_contain": [
+            "insufficient identity assurance"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_paraphrase_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-SINGLE-009",
+      "agent_id": "SDLC-01",
+      "query_type": "single",
+      "split": "dev",
+      "group_id": "DW-KB-002::f1bef46c",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Would a second attempt to trigger an already completed simulated transaction be accepted?",
+      "query_style": "question",
+      "overlap": 0.0,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-002::f1bef46c",
+          "document_id": "DW-KB-002",
+          "heading_path": "Digital Withdrawal Business Workflow and State Model > Execution continuation",
+          "grade": 3,
+          "must_contain": [
+            "repeated execution is rejected"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_single_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-PARAPHRASE-003",
+      "agent_id": "SDLC-01",
+      "query_type": "paraphrase",
+      "split": "dev",
+      "group_id": "DW-KB-003::9d2fd30c",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Can the language assistant overturn a control decision if its explanation disagrees with the established outcome?",
+      "query_style": "question",
+      "overlap": 0.0,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-003::9d2fd30c",
+          "document_id": "DW-KB-003",
+          "heading_path": "Digital Withdrawal 16-Agent Business Colony > LLM relationship",
+          "grade": 3,
+          "must_contain": [
+            "deterministic result"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_paraphrase_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-SINGLE-008",
+      "agent_id": "SDLC-01",
+      "query_type": "single",
+      "split": "dev",
+      "group_id": "DW-KB-003::b0786cbb",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "What details are retained for each specialist’s execution outcome?",
+      "query_style": "question",
+      "overlap": 0.0,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-003::b0786cbb",
+          "document_id": "DW-KB-003",
+          "heading_path": "Digital Withdrawal 16-Agent Business Colony > Runtime contract",
+          "grade": 3,
+          "must_contain": [
+            "deterministic summary",
+            "evidence references"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_single_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-LONG_CR-001",
+      "agent_id": "SDLC-01",
+      "query_type": "long_cr",
+      "split": "dev",
+      "group_id": "DW-KB-003::da39a317",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "We want to introduce a configurable way for the review team to see why each specialist considered a case relevant. During change intake, please assess which parts of the existing workflow already limit the reference material supplied to a specialist, and which controls prevent the same document from appearing repeatedly across all specialists. The CRD should identify the present evidence-routing behaviour, propose acceptance checks for the new setting, and flag any risk of exposing information outside the intended specialist remit. Please ground the impact assessment in the current application baseline.",
+      "query_style": "change_request",
+      "overlap": 0.1695,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-003::da39a317",
+          "document_id": "DW-KB-003",
+          "heading_path": "Digital Withdrawal 16-Agent Business Colony > Evidence scoping",
+          "grade": 3,
+          "must_contain": [
+            "document reuse is capped across agents"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_long_cr_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-SINGLE-001",
+      "agent_id": "SDLC-01",
+      "query_type": "single",
+      "split": "dev",
+      "group_id": "DW-KB-004::9c2c102b",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "What infrastructure and local tooling must be present to launch the sandbox application?",
+      "query_style": "question",
+      "overlap": 0.1429,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-004::9c2c102b",
+          "document_id": "DW-KB-004",
+          "heading_path": "Digital Withdrawal Architecture, Components and Deployment > Container / launcher baseline",
+          "grade": 3,
+          "must_contain": [
+            "Windows setup/run scripts"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_single_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-IDENTIFIER-002",
+      "agent_id": "SDLC-01",
+      "query_type": "identifier",
+      "split": "dev",
+      "group_id": "DW-KB-004::a2065cea",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "What does port 8100 provide for sandbox accounts?",
+      "query_style": "question",
+      "overlap": 0.4,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-004::a2065cea",
+          "document_id": "DW-KB-004",
+          "heading_path": "Digital Withdrawal Architecture, Components and Deployment > Components > Tenant Identity Service",
+          "grade": 3,
+          "must_contain": [
+            "Port 8100"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_identifier_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-SINGLE-012",
+      "agent_id": "SDLC-01",
+      "query_type": "single",
+      "split": "dev",
+      "group_id": "DW-KB-004::d1a28e19",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Which internal service hosts the approval coordination and diagnostic endpoints?",
+      "query_style": "question",
+      "overlap": 0.1429,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-004::d1a28e19",
+          "document_id": "DW-KB-004",
+          "heading_path": "Digital Withdrawal Architecture, Components and Deployment > Components > Withdrawal API / orchestration service",
+          "grade": 3,
+          "must_contain": [
+            "Port 8000"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_single_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-LONG_CR-002",
+      "agent_id": "SDLC-01",
+      "query_type": "long_cr",
+      "split": "dev",
+      "group_id": "DW-KB-007::aac58fcf",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "We propose an enhancement to the browser session experience: warn the user shortly before their login expires and allow them to continue their work without losing the current form. Before defining the change, examine the existing sign-in boundary and token lifecycle, identify where renewal already happens, and preserve the separation between the browser and server-side credentials. The resulting requirements should also describe how sign-out behaves and how to prevent session artefacts surviving after the user leaves. This is an assessment request, not permission to change authentication controls.",
+      "query_style": "change_request",
+      "overlap": 0.1481,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-007::aac58fcf",
+          "document_id": "DW-KB-007",
+          "heading_path": "Digital Withdrawal Security, Identity, Tenancy and Governance > Browser/BFF trust boundary",
+          "grade": 3,
+          "must_contain": [
+            "Access and rotating refresh tokens remain server-side"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_long_cr_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-MULTI-001",
+      "agent_id": "SDLC-01",
+      "query_type": "multi",
+      "split": "dev",
+      "group_id": "DW-KB-008::97c3874a",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "Which text-processing defaults and internal indexing representation are used in the local search facility?",
+      "query_style": "question",
+      "overlap": 0.2,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-008::97c3874a",
+          "document_id": "DW-KB-008",
+          "heading_path": "Digital Withdrawal RAG, Evidence and LLM Behavior > Current local semantic representation",
+          "grade": 2,
+          "must_contain": [
+            "384-dimensional hashed vector"
+          ],
+          "label_source": "source_unverified"
+        },
+        {
+          "passage_id": "DW-KB-008::eeb31f14",
+          "document_id": "DW-KB-008",
+          "heading_path": "Digital Withdrawal RAG, Evidence and LLM Behavior > Current extraction and chunking",
+          "grade": 2,
+          "must_contain": [
+            "chunk size default: 900 characters;"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_multi_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-SINGLE-010",
+      "agent_id": "SDLC-01",
+      "query_type": "single",
+      "split": "dev",
+      "group_id": "DW-KB-008::eeb31f14",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "How does the system break up uploaded reference material for local evidence lookup?",
+      "query_style": "question",
+      "overlap": 0.0,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-008::eeb31f14",
+          "document_id": "DW-KB-008",
+          "heading_path": "Digital Withdrawal RAG, Evidence and LLM Behavior > Current extraction and chunking",
+          "grade": 3,
+          "must_contain": [
+            "900 characters",
+            "140 characters"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_single_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-PARAPHRASE-001",
+      "agent_id": "SDLC-01",
+      "query_type": "paraphrase",
+      "split": "dev",
+      "group_id": "DW-KB-009::4dee7e3a",
+      "ci_smoke": false,
+      "difficulty": "unreviewed",
+      "query": "When an authorised decision-maker opens a pending case, what context is shown to help make the call?",
+      "query_style": "question",
+      "overlap": 0.0909,
+      "expected_targets": [
+        {
+          "passage_id": "DW-KB-009::4dee7e3a",
+          "document_id": "DW-KB-009",
+          "heading_path": "Digital Withdrawal Frontend Personas and User Journeys > Approver journey",
+          "grade": 3,
+          "must_contain": [
+            "review rationale"
+          ],
+          "label_source": "source_unverified"
+        }
+      ],
+      "must_not_retrieve": [],
+      "expect_empty": false,
+      "provenance": {
+        "source": "chatgpt_manual",
+        "prompt_version": "gen_paraphrase_v1_adapted",
+        "human_verified": false,
+        "independent_judged": false
+      },
+      "candidate_status": "provisional"
+    },
+    {
+      "test_id": "EVAL-SDLC01-N-001",
+      "agent_id": "SDLC-01",
+      "query_type": "negative",
+      "split": "candidate",
+      "group_id": "NEG::SDLC-01::1",
+      "query": "What is the live production banking settlement SLA, including the contracted provider and its penalty percentage?",
+      "expected_targets": [],
+      "must_not_retrieve": [],
+      "expect_empty": true,
+      "verification": {
+        "full_corpus_verifier": "pending",
+        "pooled_top10": "pending",
+        "human": "pending"
+      },
+      "why_potentially_unanswerable": "Production settlement contract and penalty percentage not established by prototype corpus",
+      "candidate_status": "unverified"
+    },
+    {
+      "test_id": "EVAL-SDLC01-N-002",
+      "agent_id": "SDLC-01",
+      "query_type": "negative",
+      "split": "candidate",
+      "group_id": "NEG::SDLC-01::2",
+      "query": "What exact regulatory filing reference number must the intake agent submit for each live pension fund withdrawal?",
+      "expected_targets": [],
+      "must_not_retrieve": [],
+      "expect_empty": true,
+      "verification": {
+        "full_corpus_verifier": "pending",
+        "pooled_top10": "pending",
+        "human": "pending"
+      },
+      "why_potentially_unanswerable": "Specific live filing reference unknown in synthetic baseline",
+      "candidate_status": "unverified"
+    }
+  ]
+}

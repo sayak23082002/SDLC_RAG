@@ -1,0 +1,31 @@
+{
+  "seed": 13,
+  "positive_quotas": {
+    "single": 12,
+    "paraphrase": 4,
+    "identifier": 3,
+    "multi": 4,
+    "broad": 2,
+    "long_cr": 2
+  },
+  "positive_planned": 27,
+  "passages_per_source_document": {
+    "DW-KB-001": 3,
+    "DW-KB-002": 3,
+    "DW-KB-003": 3,
+    "DW-KB-004": 3,
+    "DW-KB-007": 3,
+    "DW-KB-008": 2,
+    "DW-KB-009": 3,
+    "DW-KB-010": 2,
+    "DW-KB-011": 2,
+    "DW-SDD-001": 3
+  },
+  "max_primary_passage_reuse": 2,
+  "sampling_caveats": [
+    "Guide 6-primary-cases-per-document floor cannot be met for a single-agent 27-positive-case scope over 10 permitted documents (requires at least 60 primary cases). This handoff uses best-effort per-document coverage, no invented extra cases.",
+    "The primary and extra passage pair for multi cases is provisional and must be checked for genuine multi-passage necessity.",
+    "Generator may reject planned passage and ask for deterministic resampling with logged reason.",
+    "No evaluation cases have been validated or scored."
+  ]
+}

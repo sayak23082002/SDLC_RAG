@@ -1,0 +1,46 @@
+﻿curated_document_id,source_path,evidence_used
+DW-SDD-001,README.md,"Runtime topology, agent model, trust boundaries, limitations"
+DW-SDD-001,docs/CURRENT-TECHNICAL-BLUEPRINT.md,"Topology, domain, orchestration, security, tenant knowledge, deployment; SDLC paragraph excluded"
+DW-SDD-001,backend/app/agents.py,"16-agent registry, rules, hard stops, specialist evidence"
+DW-SDD-001,backend/app/orchestrator.py,Intent/retrieval/case creation/decision state/persistence
+DW-SDD-001,backend/app/main.py,"Business endpoints, authorization, approvals, RAG, evidence, diagnostics; SDLC routes excluded"
+DW-SDD-001,bff_service/app.py,"Session, auth forwarding, proxy/WebSocket, origin/rate controls; SDLC routes excluded"
+DW-SDD-001,tenant_service/app.py,Tenant/users/JWT/member profile/revocation/internal debit
+DW-SDD-001,backend/app/rag.py,"Extraction, chunking, semantic representation, search/access filters"
+DW-SDD-001,backend/app/mock_executor.py,"Mock-only execution, idempotency, reconciliation/report continuation"
+DW-SDD-001,RELEASE-AUDIT-2026-09-26.md,26-Sep release verification baseline
+DW-KB-001,README.md,Application purpose and business positioning
+DW-KB-001,backend/seed/digital_withdrawal_knowledge.md,Operating model and governance
+DW-KB-002,backend/app/agents.py,Agent sequence and deterministic controls
+DW-KB-002,backend/app/orchestrator.py,Route/state transitions and workflow creation
+DW-KB-002,backend/app/main.py,Human decision/document cycle
+DW-KB-002,backend/app/mock_executor.py,Execution continuation and rollback
+DW-KB-003,backend/app/agents.py,Agent registry and evidence terms
+DW-KB-003,TEST-REPORT-2026-09-16.md,Specialist evidence/LLM/hard-stop verification
+DW-KB-004,docs/architecture.puml,Application component diagram
+DW-KB-004,docker-compose.yml,Service/container topology
+DW-KB-004,Dockerfile,Python 3.12 runtime image
+DW-KB-004,frontend/package.json,React/Vite versions
+DW-KB-005,DEVELOPER-GUIDE.md,Business API summary
+DW-KB-005,backend/app/models.py,Business request models; SDLC models excluded
+DW-KB-005,frontend/src/gateway.js,Browser gateway and WebSocket behavior
+DW-KB-006,backend/app/database.py,Withdrawal DB schema; sdlc_runs excluded
+DW-KB-006,tenant_service/app.py,Tenant DB schema
+DW-KB-006,bff_service/app.py,Session DB schema
+DW-KB-007,backend/app/security.py,"JWT validation, introspection, injection guard"
+DW-KB-007,bff_service/app.py,"HttpOnly sessions, origin, rate limits, role gates"
+DW-KB-007,backend/app/runtime.py,Tenant/audit/execution governance checks; SDLC table reference excluded
+DW-KB-008,backend/app/rag.py,RAG implementation
+DW-KB-008,backend/app/llm.py,"Provider behavior, evidence/system prompt, fallback"
+DW-KB-008,backend/app/agents.py,Agent-specific evidence scoping
+DW-KB-009,frontend/src/main.jsx,Member/Admin/Approver journeys; SDLC UI excluded
+DW-KB-009,frontend/src/gateway.js,Browser/BFF interface behavior
+DW-KB-010,RELEASE-AUDIT-2026-09-26.md,Final release evidence
+DW-KB-010,DEMO_TEST_CASES.md,Business demonstration scenarios
+DW-KB-010,CUSTOMER-MANUAL-ACCEPTANCE-TESTS.md,MAT-13/14/15 and relevant security/isolation acceptance; SDLC MATs excluded
+DW-KB-011,backend/app/agents.py,Deterministic business rules
+DW-KB-011,backend/app/models.py,Input constraints
+DW-KB-011,backend/app/main.py,"Consent, decision and evidence lifecycle"
+DW-KB-012,README.md,Known limitations/production gates
+DW-KB-012,docs/adr/0001-production-persistence.md,Production persistence decision
+DW-KB-012,CODE-REVIEW.md,Production-readiness boundary

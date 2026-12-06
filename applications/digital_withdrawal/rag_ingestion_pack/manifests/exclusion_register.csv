@@ -1,0 +1,30 @@
+﻿source_or_pattern,decision,reason,action
+backend/app/sdlc.py,EXCLUDE,Legacy SDLC-framework runtime; not Digital Withdrawal business application knowledge.,Do not ingest.
+backend/config/sdlc_agents.json,EXCLUDE,Legacy SDLC agent manifest/config.,Do not ingest.
+tests/test_sdlc.py,EXCLUDE,Tests legacy SDLC implementation.,Do not ingest.
+frontend/src/sdlc.css,EXCLUDE,Legacy SDLC UI styling.,Do not ingest.
+backend/app/main.py,FILTER,Contains Digital Withdrawal APIs plus legacy /api/sdlc/* routes and SDLCRuntime wiring.,Use only business routes/functions; curated docs supersede raw ingestion.
+bff_service/app.py,FILTER,Contains BFF business routes plus /api/sdlc/* proxy routes.,Use business/session/proxy/WebSocket sections only.
+frontend/src/main.jsx,FILTER,Contains Member/Admin/Approver business UI plus SdlcFactory and SDLC state/routes.,Use business personas/journeys; exclude SdlcFactory/SDLC UI.
+backend/app/models.py,FILTER,Contains Withdrawal request/search/approval models plus SDLC request/decision models.,"Use WithdrawalInput, ChatRequest, SearchRequest, ApprovalDecision, MockExecutionRequest only."
+backend/app/database.py,FILTER,Contains business schema plus sdlc_runs table.,Use business/evidence/audit tables; exclude sdlc_runs.
+backend/app/runtime.py,FILTER,Governance controls include sdlc_runs in a tenant-scope check.,Use application governance logic but do not model sdlc_runs as business state.
+docs/CURRENT-TECHNICAL-BLUEPRINT.md,FILTER,Good current app blueprint but purpose/domain sections also mention SDLC and include an SDLC workflow paragraph.,Use application topology/domain/security/deployment sections; exclude SDLC workflow content.
+README.md,FILTER,Primary app documentation but also describes legacy SDLC agent set and SDLC smoke checks.,Use application/runtime/security/deployment content only.
+CUSTOMER-SANDBOX-DEPLOYMENT.md,FILTER_OR_SKIP,Large portions describe old SDLC deployment workflow; remaining infrastructure guidance is secondary.,Use curated deployment/NFR doc instead of raw ingestion.
+CUSTOMER-MANUAL-ACCEPTANCE-TESTS.md,FILTER,Mixes SDLC tests with Digital Withdrawal business tests.,Use business withdrawal/security/tenant cases; exclude SDLC-specific MAT cases.
+FUNCTIONAL-REMEDIATION-2026-09-26.md,FILTER,Mixes business fixes with SDLC UI/problem-statement items.,Use business-only findings.
+artifacts/Digital_Withdrawal_Solution_Design.docx,FILTER_OR_SKIP,Contains useful application design plus a legacy 'SDLC agent mesh' and some aspirational statements not fully implemented.,Curated SDD supersedes raw ingestion.
+artifacts/output/Digital_Withdrawal_Executive_Deck.pptx,EXCLUDE,"Presentation derivative, not canonical source.",Do not ingest.
+artifacts/output/Member_Withdrawal_Review_Response.docx,EXCLUDE,Review/presentation derivative.,Do not ingest.
+outputs/ADMIN_WORKFLOW_REVIEW_RESPONSE.docx,EXCLUDE,Review derivative.,Do not ingest.
+ELEVENLABS_DEMO_SCRIPT.md,EXCLUDE,"Demo narration, not application source of truth.",Do not ingest.
+ElevenLabs_Untitled_project (3).mp3,EXCLUDE,Audio artifact.,Do not ingest.
+artifacts/build_deck.mjs; artifacts/build_document.py; artifacts/generate_member_review_response.py; docs/create_admin_review_response.py,EXCLUDE,Artifact-generation utilities.,Do not ingest.
+backend/data/*.db*; tenant_service/data/*.db*; bff_service/data/*.db*,EXCLUDE,"Runtime state/sample data, not stable baseline knowledge; may contain session/user state.",Do not ingest.
+logs/*,EXCLUDE,Runtime logs; noisy and potentially sensitive.,Do not ingest baseline.
+frontend/.env; any .env* except examples,EXCLUDE,Local configuration/secrets.,Never ingest.
+frontend/node_modules/**; **/__pycache__/**,EXCLUDE,Dependencies/compiled caches.,Do not ingest.
+withdrawal-fixes*.patch,EXCLUDE,Historical patch artifacts.,Do not ingest.
+DB Flush.txt,EXCLUDE,Operational maintenance note.,Do not ingest.
+Beneficiary Nomination CR or any future CR,EXCLUDE_FROM_BASELINE,"Run-specific change input, not current application baseline.",Pass directly to SDLC-01; ingest only after approved implementation updates application baseline.

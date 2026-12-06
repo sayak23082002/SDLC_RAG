@@ -1,0 +1,72 @@
+[
+  {
+    "stage": "S0",
+    "deliverable": "AVD manifest and revised SDD aligned",
+    "status": "prepared; live corpus not verified"
+  },
+  {
+    "stage": "S1",
+    "deliverable": "208-passage reconstructed inventory",
+    "status": "prepared; Chroma IDs pending verification"
+  },
+  {
+    "stage": "S2",
+    "deliverable": "SDLC-01 persona and permission mapping",
+    "status": "prepared; AVD enforced policy pending verification"
+  },
+  {
+    "stage": "S3",
+    "deliverable": "27-case sample plan",
+    "status": "prepared; 6-per-document constraint infeasible at 27 cases"
+  },
+  {
+    "stage": "S4",
+    "deliverable": "12-pilot candidate set",
+    "status": "generated; human review pending"
+  },
+  {
+    "stage": "S5",
+    "deliverable": "27 positive candidates and initial filters",
+    "status": "generated; full validity/independent review pending"
+  },
+  {
+    "stage": "S6",
+    "deliverable": "lexical pool tool and judging protocol",
+    "status": "awaiting AVD retrieval and independent judges"
+  },
+  {
+    "stage": "S7",
+    "deliverable": "3 negative + 3 isolation candidates",
+    "status": "generated; verification pending"
+  },
+  {
+    "stage": "S8",
+    "deliverable": "review queue and gold intake",
+    "status": "awaiting human reviewers"
+  },
+  {
+    "stage": "S9",
+    "deliverable": "DEV/TEST/GATE provisional datasets; empty gold/smoke",
+    "status": "NOT benchmark-ready"
+  },
+  {
+    "stage": "S10",
+    "deliverable": "sanity-run protocol",
+    "status": "awaiting approved labels and retrieval"
+  },
+  {
+    "stage": "S11",
+    "deliverable": "retrieval log scorer",
+    "status": "awaiting live AVD logs"
+  },
+  {
+    "stage": "S12",
+    "deliverable": "tuning ledger and protocol",
+    "status": "awaiting DEV baseline"
+  },
+  {
+    "stage": "S13",
+    "deliverable": "release ledger and freeze protocol",
+    "status": "awaiting approved release"
+  }
+]

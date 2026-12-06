@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: sel-sdlc-rag
+Version: 0.2.0
+Summary: Generic application-scoped Chroma RAG subsystem for the SEL-based SDLC framework
+Requires-Python: >=3.12
+Requires-Dist: chromadb>=0.5
+Requires-Dist: PyYAML>=6
+Requires-Dist: requests>=2.31
+Requires-Dist: python-dotenv>=1
+Requires-Dist: pytest>=9.2.0
+Requires-Dist: fastapi>=0.162.0
+Requires-Dist: pypdf>=6.21.4
+Requires-Dist: python-docx>=1.2.0
+Requires-Dist: python-pptx>=1.0.2
+Requires-Dist: openpyxl>=3.1.5
+Requires-Dist: pandas>=3.1.0
+Requires-Dist: tabulate>=0.10.0
+Requires-Dist: python-multipart>=0.0.33
+Provides-Extra: test
+Requires-Dist: pytest>=8; extra == "test"

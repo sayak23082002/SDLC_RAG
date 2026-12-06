@@ -1,0 +1,2 @@
+[console_scripts]
+sdlc-rag = rag.cli:main

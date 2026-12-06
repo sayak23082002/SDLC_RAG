@@ -1,0 +1,36 @@
+{
+  "agent_id": "SDLC-01",
+  "name": "Source Intake",
+  "direct_input": "Change Request / CRD (run-specific, not baseline RAG)",
+  "priority_documents": [
+    "DW-SDD-001",
+    "DW-KB-001",
+    "DW-KB-002",
+    "DW-KB-003",
+    "DW-KB-004",
+    "DW-KB-007",
+    "DW-KB-010",
+    "DW-KB-011"
+  ],
+  "authorised_documents": [
+    "DW-KB-001",
+    "DW-KB-002",
+    "DW-KB-003",
+    "DW-KB-004",
+    "DW-KB-007",
+    "DW-KB-008",
+    "DW-KB-009",
+    "DW-KB-010",
+    "DW-KB-011",
+    "DW-SDD-001"
+  ],
+  "prohibited_documents": [
+    "DW-KB-005",
+    "DW-KB-006",
+    "DW-KB-012"
+  ],
+  "knowledge_needed": "Application purpose/capabilities, existing workflow, business colony, current architecture, governance/security constraints, current-state evidence, implemented rules.",
+  "retrieval_goal": "Understand current application baseline and identify impacted areas without embedding CR-specific data into permanent RAG.",
+  "policy_interpretation": "Manifest consumer_agents define permitted docs; matrix priority list is ranking focus, not exhaustive access. Confirmed by user.",
+  "corpus_version": "70807c3d7f4780ceca5dfff385b71ee58b047586c42af4d7dcbebd950cec9456"
+}

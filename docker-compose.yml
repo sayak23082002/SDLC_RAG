@@ -1,0 +1,60 @@
+services:
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: sel-sdlc-chromadb
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./chroma_data:/data
+    environment:
+      - IS_PERSISTENT=TRUE
+      - ANONYMIZED_TELEMETRY=FALSE
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/localhost/8000'"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+
+  rag-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sel-sdlc-rag-api
+    ports:
+      - "8000:8000"
+    depends_on:
+      chromadb:
+        condition: service_healthy
+    environment:
+      - DEFAULT_APPLICATION=digital_withdrawal
+      - CHROMA_MODE=http
+      - CHROMA_HOST=chromadb
+      - CHROMA_PORT=8000
+      # Connects from inside Docker container to Ollama running on your Windows host
+      # - OLLAMA_URL=http://10.73.83.83:11434
+      - OLLAMA_URL=http://127.0.0.1:11434
+      - EMBEDDING_MODEL=mxbai-embed-large
+      - EMBEDDING_DIMENSION=1024
+      - PARTITION_BY_CATEGORY=true
+    volumes:
+      # Mount applications directory so manifest changes and /onboard writes persist on host
+      - ./applications:/app/applications
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  rag-api-mw:
+    build: { context: ., dockerfile: Dockerfile }
+    container_name: sel-sdlc-rag-api-mw
+    ports: ["8002:8000"]
+    depends_on: { chromadb: { condition: service_healthy } }
+    environment:
+      - DEFAULT_APPLICATION=member_withdrawal
+      - CHROMA_MODE=http
+      - CHROMA_HOST=chromadb
+      - CHROMA_PORT=8000
+      - OLLAMA_URL=http://192.168.29.237:11434
+      - EMBEDDING_MODEL=mxbai-embed-large
+      - EMBEDDING_DIMENSION=1024
+      - PARTITION_BY_CATEGORY=true
+    volumes: ["./applications:/app/applications"]

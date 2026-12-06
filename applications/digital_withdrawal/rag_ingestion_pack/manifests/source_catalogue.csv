@@ -1,0 +1,80 @@
+﻿source_path,decision,authority,source_type,curated_targets,raw_ingest,sha256,size_bytes,reason_or_usage
+.gitignore,SUPPORT_ONLY,low,operational,,NO,ca21fb435404136ecfc116ec426c0bcaef469620cf7b944c795ed2ff575643e9,592,Operational/config support; do not ingest.
+AUDIT-REMEDIATION-2026-09-23.md,CURATE_SUPPORT,low,remediation_history,DW-KB-006;DW-KB-007,NO,72ce29d603675733022e4040bcd43024237d12730d35480a9c809e0c4b0e1c25,7287,Historical audit/security corroboration.
+CODE-REVIEW.md,CURATE_SUPPORT,medium,production_readiness,DW-KB-012,NO,2bc1a8ac110ebf4e86f9f025a27da0073d81aabd6bf9d1565b8082f4abd067e3,838,Production-readiness boundary and risks.
+CUSTOMER-MANUAL-ACCEPTANCE-TESTS.md,FILTER_CURATE,medium,acceptance_evidence,DW-KB-010,NO,b6cc65ba42735a83b231945c856bbdf57fe61a8c50880090fb19a425f644207f,19890,Use Digital Withdrawal acceptance cases only; exclude SDLC-specific cases.
+CUSTOMER-SANDBOX-DEPLOYMENT.md,FILTER_CURATE,medium,deployment,DW-KB-012,NO,4ffbfd95f7ad3e2b39fe01d1223d75eec7f41c3eba3276a4c16220ad7744a7de,6655,Use business/sandbox/production-boundary content only.
+DEFECT-CLOSURE-2026-09-18.md,CURATE_SUPPORT,low,remediation_history,DW-KB-010,NO,6a2b4396937ac449a6f8265d7b6a51ab9e2e8ab8d937fff6f1f1bdc97f001555,2369,Historical closure evidence only.
+DEFECT-REMEDIATION.md,CURATE_SUPPORT,low,remediation_history,DW-KB-007;DW-KB-010,NO,91614b46f326fefb64866376d00bdec41a17cd513d3a4272b3a64cd0ec813117,7238,Use only where it corroborates current implemented behavior.
+DEMO_TEST_CASES.md,CURATE_SUPPORT,medium,acceptance_evidence,DW-KB-010,NO,4b5ae9b5c82a4b4561b6525227d4d65d0562a8d92c8851c5001f2be68865dc06,2128,Business demo scenarios supporting current-state behavior.
+DEVELOPER-GUIDE.md,FILTER_CURATE,high,developer_runtime,DW-SDD-001;DW-KB-005,NO,ee6165f935c86f94f4eefa75c03f81da98b8cb81b13b62ad842c7e21cb5f1f0f,4066,Business API/runtime details; use only business application portions.
+Dockerfile,CURATE,high,deployment,DW-KB-004,NO,c0362cdcd832fc43d4a6f6867a6dd24748aaff4755ae6adb4c5725a9bacf8ed5,370,Python 3.12 runtime source.
+ElevenLabs_Untitled_project (3).mp3,EXCLUDE,none,media,,NO,cee34d3ac540989a443b23ec7f84ef025d781d0a7c57169fb7eb2046647acb2c,10906966,Demo audio derivative.
+FUNCTIONAL-REMEDIATION-2026-09-25.md,CURATE_SUPPORT,low,remediation_history,DW-KB-008;DW-KB-010,NO,4f648d1dd007f812bf39f5fd5d7be80d7d70accb780a850fef51b6f534101c28,4067,Historical support; lower authority than current code.
+FUNCTIONAL-REMEDIATION-2026-09-26.md,FILTER_CURATE,low,remediation_history,DW-KB-010,NO,043dfee1a78b34b541a05b72fdb56c2c25489f07434db072773bc51bca4f1d5e,4917,Mixed application/SDLC remediation; business-only corroboration.
+README.md,FILTER_CURATE,high,application_overview,DW-SDD-001;DW-KB-001;DW-KB-004;DW-KB-012,NO,4bd44db0450b946d3fbc3edc139bcf03c1f80c770fa4b7db2ad9741dca6e02a3,13124,Application/runtime/security/deployment source; legacy SDLC portions must be filtered.
+RELEASE-AUDIT-2026-09-26.md,CURATE_SUPPORT,high,release_evidence,DW-SDD-001;DW-KB-010,NO,ee18cc963dfa85f520445218e1e5e258515ffbe29ac99013692de9faf049d6f0,2000,Primary release verification baseline.
+REMEDIATION-2026-09-24.md,CURATE_SUPPORT,low,remediation_history,DW-KB-007;DW-KB-008;DW-KB-010,NO,65c2ed97742e0f90b6ee128b59829b137e58d57a3f61c1c4c8daab10b3309f5d,4177,Historical support; lower authority than current code.
+TEST-REPORT-2026-09-16.md,CURATE_SUPPORT,medium,test_evidence,DW-KB-003;DW-KB-008;DW-KB-010,NO,e4c13f0e70f4c4df9ba5ba10c8c82047015950479ada84285b81f4817a8a85dc,6590,Supporting behavioral test evidence.
+artifacts/Digital_Withdrawal_Solution_Design.docx,FILTER_OR_SKIP,low,legacy_solution_design,DW-SDD-001,NO,9cf893d29b93faddd4954b6077934ad81a6efc33b74e3fd93cd2b213fb0b8843,42957,Mixed useful app design + legacy SDLC mesh + aspirational statements; curated SDD supersedes it.
+artifacts/build_deck.mjs,EXCLUDE_DERIVATIVE,none,artifact_utility,,NO,baa5d395db9f56c530863e39be16ea1a197d748aca3c06433a7f24b34cd80604,9424,"Generated artifact or utility, not canonical app knowledge."
+artifacts/build_document.py,EXCLUDE_DERIVATIVE,none,artifact_utility,,NO,80bb91dd6156540e438ae36457a21ec50431b38e2e14ffa37788defbb95bdcb1,13044,"Generated artifact or utility, not canonical app knowledge."
+artifacts/generate_member_review_response.py,EXCLUDE_DERIVATIVE,none,artifact_utility,,NO,a2e88294bf9da6baff7e3862553f89b42c33e74978464331641f324997c72d7d,20553,"Generated artifact or utility, not canonical app knowledge."
+artifacts/output/Digital_Withdrawal_Executive_Deck.pptx,EXCLUDE_DERIVATIVE,none,generated_derivative,,NO,0a1bbb1fe62ccc87bfc9073ed88e04e8c7c6979e0ed0c0ec6ce48f7c85e11db4,40810,Generated visual/presentation derivative; source text/PlantUML preferred.
+artifacts/output/Member_Withdrawal_Review_Response.docx,EXCLUDE_DERIVATIVE,none,generated_output,,NO,be67a6d74e3744e12828e920ef73d50e36544522f769cff5576dcee40793f032,44412,Generated review/acceptance derivative; curated evidence preferred.
+backend/app/agents.py,CURATE,highest,business_agent_logic,DW-SDD-001;DW-KB-002;DW-KB-003;DW-KB-008;DW-KB-011,NO,42add1da60609a97df6f5f4a86d7992cb1e36511cbb031b8c544d0adc8a6774e,12208,"Executable 16-agent registry, deterministic rules, specialist evidence routing."
+backend/app/config.py,CURATE,medium,configuration,DW-KB-004;DW-KB-012,NO,4cb851a145ebcbbbce58d2164f9a531014fa8c7bc6345901253f8d44de6a203c,1584,Runtime configuration and service boundary inputs.
+backend/app/database.py,FILTER_CURATE,highest,persistence_schema,DW-KB-006,NO,82da3d2971a005d966b8cbec0789bda43a3b1407eaf8d37cbc2cfc1fedbb8a9b,5489,Use business/evidence/audit tables; exclude co-located SDLC table.
+backend/app/env_loader.py,CURATE,medium,configuration,DW-KB-004,NO,d7143b3e2ddfaabc586b7d5d6a2302aeb0770890328beb8390f65b98ac0343c5,721,Environment loading behavior; no secret values.
+backend/app/intent.py,CURATE,highest,intent_routing,DW-KB-001;DW-KB-002,NO,288bd52fe13ef94b2c549feea9df0a062573d66413d075ed848ed2c1ae489f74,2360,Executable knowledge-vs-action routing.
+backend/app/llm.py,CURATE,high,llm_behavior,DW-KB-008,NO,cd98262c93e3e2cdcb02551b6ad9a150e42f956448c02811f7e01e4ba2f7d1d8,7663,"Provider behavior, evidence constraints and fallback."
+backend/app/main.py,FILTER_CURATE,highest,withdrawal_api,DW-SDD-001;DW-KB-002;DW-KB-005;DW-KB-011,NO,da7c3e306ddfb93ea7ab4e5741bd02f2289eefd57285573aad3abaec3ef48daf,28316,Use Digital Withdrawal API/routes; exclude co-located SDLC endpoints/runtime.
+backend/app/mock_executor.py,CURATE,highest,mock_execution,DW-SDD-001;DW-KB-002;DW-KB-011,NO,a2099f009b62bc8e1dd46870479a7829f3e9f089cf091cb0b0a408bc84c1eac3,5651,Mock-only approved execution and idempotency.
+backend/app/models.py,FILTER_CURATE,highest,api_models,DW-KB-005;DW-KB-011,NO,b93af85f442782b6e84c10316d80953fc3ca6b019e126b45b661148f54e1ca13,1886,Use withdrawal/search/approval/execution models; exclude co-located SDLC models.
+backend/app/observability.py,CURATE,high,observability,DW-KB-006;DW-KB-012,NO,6bb086a3c996e37f66e8466d7ee4a522090e5e270e20c81841e33fe1b8f2cb9b,784,Operational logging/diagnostic behavior.
+backend/app/orchestrator.py,CURATE,highest,business_orchestration,DW-SDD-001;DW-KB-002;DW-KB-011,NO,ca6836e7990b728e07393843835148903e20682139d92135bbf0dc3ecaa7d610,6611,Executable withdrawal orchestration and state transitions.
+backend/app/rag.py,CURATE,highest,rag_implementation,DW-SDD-001;DW-KB-008,NO,672094e8f90d06cd2c6993b8210587fd2dadbbd3bc056201af32afd41718eb0a,10719,Executable extraction/chunking/vector/search/access behavior.
+backend/app/reports.py,CURATE,high,completion_reporting,DW-KB-002;DW-KB-006,NO,68e2bc228c1b481fda4eb21ab624e26a5d061604b0e9f2f42a56b1c0e97ae1cb,1669,Deterministic completion/report generation.
+backend/app/runtime.py,FILTER_CURATE,high,governance_runtime,DW-KB-007,NO,6a68606fb19008dc6a1175a711d33239bb943497081f6580fde717247a4960db,3487,Use application governance checks; filter co-located SDLC references.
+backend/app/sdlc.py,EXCLUDE,none,legacy_sdlc,,NO,a89a41dab4c07dd19d8ef1ade5a0b07cb48446c95ea1aab863ee01c243fff4d7,17605,Legacy/hard-wired SDLC framework implementation.
+backend/app/security.py,CURATE,highest,security,DW-SDD-001;DW-KB-007,NO,796ddd298854fef6f6f86f36a4fe070d1776fd1285602fd336a0c551692ce0d8,2503,"Executable JWT, introspection, injection and masking controls."
+backend/config/sdlc_agents.json,EXCLUDE,none,legacy_sdlc,,NO,4918bc8f636e4d16fa2c291b03fe83bd8d8f8d9d36bb452b073a94b4a0065d0f,2192,Legacy SDLC agent config.
+backend/seed/digital_withdrawal_knowledge.md,CURATE,high,business_operating_model,DW-KB-001;DW-KB-008,NO,7e873bf7fd11438a56115d03b19b13684ed50154195593b8f0105075efcf246c,1133,Seed business/governance knowledge.
+bff_service/app.py,FILTER_CURATE,highest,bff,DW-SDD-001;DW-KB-005;DW-KB-006;DW-KB-007,NO,11d12bb8dc0df922e8f51dcb08256b8c03855669082497c1dfe5f7c810f2c2ad,18753,Use session/auth/proxy/WebSocket/origin/rate behavior; exclude SDLC proxy routes.
+configure-middleware-local.ps1,SUPPORT_ONLY,medium,deployment,DW-KB-004;DW-KB-007,NO,899d8f3d88551afc7807b36915a1205cb72b5e5c7bf2acd5afcb0040cb269918,1400,Local middleware configuration evidence.
+docker-compose.yml,CURATE,high,deployment,DW-KB-004,NO,117a43a113db998b53082eaceb2a049014caadf0d25a2924d1d460015a44694f,1596,Four-service topology and ports.
+docs/CURRENT-TECHNICAL-BLUEPRINT.md,FILTER_CURATE,high,solution_architecture,DW-SDD-001;DW-KB-004,NO,fec71e64563072270ffdc72d6e3a207a57d9ebf03d5dab0898d6765d60d6feca,5621,Strong current architecture source but contains co-located SDLC material.
+docs/adr/0001-production-persistence.md,CURATE,medium,architecture_decision,DW-KB-012,NO,e1750db307d31d94e4d3d494073c5a6513092ac44d7defba711b458598efac37,770,Production persistence boundary and target-state constraint.
+docs/architecture.puml,CURATE,high,architecture_diagram,DW-SDD-001;DW-KB-004,NO,a9bdb844420bd911ef71302c76a8251845cfc7f88ba82ea95a985230733f6633,705,Application component/topology source.
+docs/architecture.svg,EXCLUDE_DERIVATIVE,none,generated_derivative,,NO,0e021b5e580f84407d7855851fc6dc7e7819793af42e96092e516bd566db386b,1594,Generated visual/presentation derivative; source text/PlantUML preferred.
+docs/business-agent-flow.puml,CURATE,high,business_agent_flow,DW-SDD-001;DW-KB-002;DW-KB-003,NO,a298ad5618c92eb728ec02de13517a7e8265e84851bf1c5ed497e584e28ab838,356,Business-agent flow source.
+docs/business-agent-flow.svg,EXCLUDE_DERIVATIVE,none,generated_derivative,,NO,db906a502ec2697d3546b58d137c5c78b2734dae6b32fc642a09a91a14c12c5c,1249,Generated visual/presentation derivative; source text/PlantUML preferred.
+docs/create_admin_review_response.py,EXCLUDE_DERIVATIVE,none,artifact_utility,,NO,5a1c31ff42a5f1b7b96d1ec9a0ef21fcd6843fbbd3f7b1a30608bda99a2ebb1a,12708,"Generated artifact or utility, not canonical app knowledge."
+docs/functional-flow.puml,CURATE,high,functional_flow,DW-SDD-001;DW-KB-002,NO,a14b9bc462c7a7ae00638d508dbdc6fd5683341be4d88f17df52de8e2c949726,471,Business functional flow source.
+docs/functional-flow.svg,EXCLUDE_DERIVATIVE,none,generated_derivative,,NO,49f253b12acdbb1a8b76915c724bcd00e4afb59686d20d734857e3ac6fec086f,978,Generated visual/presentation derivative; source text/PlantUML preferred.
+frontend/.env,EXCLUDE,none,other,,NO,b957ed841c6eeb9c9ef4e3bf5623e5f810a0dbd47fec2b8ed3ea6cbe2d32ba94,186,Not required for application RAG baseline.
+frontend/.env.example,EXCLUDE,none,other,,NO,b957ed841c6eeb9c9ef4e3bf5623e5f810a0dbd47fec2b8ed3ea6cbe2d32ba94,186,Not required for application RAG baseline.
+frontend/Dockerfile,CURATE,medium,deployment,DW-KB-004,NO,6c42dc85d1744c18e3fbab568c39a63a5b2262c86b28500da69a3320314bef5c,202,Frontend build/runtime source.
+frontend/package.json,CURATE,high,technology_stack,DW-KB-004,NO,8d020d503c0fafeb7c0d2cc4e74c06644932fc450c451c5ab7c3e232976e10d5,467,Authoritative UI dependency/version source.
+frontend/src/gateway.js,CURATE,highest,frontend_gateway,DW-KB-005;DW-KB-009,NO,10eec7b2d7873f632e03cfbc5b74020d25558317c6b639df9d80b5ec49203ad0,3610,Browser/BFF HTTP and WebSocket contracts.
+frontend/src/main.jsx,FILTER_CURATE,highest,frontend_journeys,DW-SDD-001;DW-KB-009,NO,f9da8b68d2e45df62a88e8fd2bd8492debab9b963c9cdf6b99caa26b4fcebac5,35996,Use Member/Admin/Approver application UI only; exclude co-located SDLC factory UI.
+frontend/src/sdlc.css,EXCLUDE,none,legacy_sdlc,,NO,d3e5ceea3bb229ffeda68cdd48ee436407f2030d6286f00e60e003bfcf0dc9b6,2086,Legacy SDLC UI styling.
+outputs/ADMIN_WORKFLOW_REVIEW_RESPONSE.docx,EXCLUDE_DERIVATIVE,none,generated_output,,NO,6ffbef7add3153af3992291932744bcd3f813949b83a6aecd7832faff48d6099,41773,Generated review/acceptance derivative; curated evidence preferred.
+outputs/customer-manual-acceptance/Customer_Sandbox_Manual_Acceptance_Tests.xlsx,EXCLUDE_DERIVATIVE,none,generated_output,,NO,30038615f3e9069fbbfbaa047ca462a350df6aa113c540f44e5cb0e998307e72,60286,Generated review/acceptance derivative; curated evidence preferred.
+pytest.ini,SUPPORT_ONLY,low,operational,,NO,8e9e47a25bb4c3273034ec74840a28b865937cffc6fae066e1ac19db4b4f4a75,339,Operational/config support; do not ingest.
+requirements.txt,CURATE,high,technology_stack,DW-KB-004,NO,23486fb02c6eb5f964732dcfc78a80cf93bf7a4b8382df8dd9c9e65dee4ee742,200,Python dependency source.
+run-avd.ps1,SUPPORT_ONLY,medium,deployment,DW-KB-004;DW-KB-012,NO,d75eaf69e5426a49d6d3a9a1c4f5515dd26e5bda5dd97fef8ed7655ff0ddfc82,3098,AVD startup evidence; curated deployment summary preferred.
+run.ps1,SUPPORT_ONLY,medium,deployment,DW-KB-004,NO,ba22e3c92a39b5995026689be8eba3af4b5c4120b362827391e2a52ecc2acc40,607,Local startup evidence.
+tenant_service/app.py,CURATE,highest,identity_tenancy,DW-SDD-001;DW-KB-005;DW-KB-006;DW-KB-007,NO,bfc7f52c3a02987888a16713cf296e32161cd2078a42ddb4198e3b1278b98464,13227,Tenant/user/JWT/member context and synthetic internal debit.
+tests/test_analytics.py,CURATE_SUPPORT,medium,automated_test,DW-KB-010,NO,b7393ffeaf1f4fa12b830fa9214ca2bb9cf988748a1e58d5a6d03e1043e2ab69,5112,Application analytics/diagnostic verification.
+tests/test_api.py,CURATE_SUPPORT,medium,automated_test,DW-KB-010,NO,4f3f7980a54051028fc8cdc4fe2f8710d2557cc7e58e9db8bdbfaedca47f8916,22558,Application API verification.
+tests/test_bff_service.py,CURATE_SUPPORT,medium,automated_test,DW-KB-007;DW-KB-010,NO,ac53061654e23c774bb3946766e6832dc74256ee6463276727480d2525296db4,9045,BFF session/security/proxy verification.
+tests/test_intent.py,CURATE_SUPPORT,medium,automated_test,DW-KB-001;DW-KB-010,NO,1d38c170d1d90a07f2152a1ebcb50f87c1496674d9a29b28c4baaa1748951851,781,Intent routing verification.
+tests/test_llm.py,CURATE_SUPPORT,medium,automated_test,DW-KB-008;DW-KB-010,NO,e2b22552c8fc297cdcda78ac29198f3167586491c114986881076b54e0bf81a8,3353,LLM fallback/behavior verification.
+tests/test_rag.py,CURATE_SUPPORT,medium,automated_test,DW-KB-008;DW-KB-010,NO,bf34a488ff64c429f2c91eb5579e0d79f89dbf12e8b534bc9d76655fa565f33a,2707,RAG retrieval/isolation verification.
+tests/test_runtime.py,FILTER_CURATE,medium,automated_test,DW-KB-007;DW-KB-010,NO,cacca61b8c1972e7de012c068cdf6d0b46755b9d7c56a0a02aac710600b06732,984,Use application governance tests; filter SDLC-linked assertions.
+tests/test_sdlc.py,EXCLUDE,none,legacy_sdlc,,NO,faf6a5f4730f5770e424fa375263a17b2081196dfc2e8f104d16c11257e04e9a,3469,Legacy SDLC tests.
+tests/test_security.py,CURATE_SUPPORT,medium,automated_test,DW-KB-007;DW-KB-010,NO,6a5b01a45a682096d8980f24a7f7557273661087184337ad58551b33b6bfdc47,1548,Security verification.
+tests/test_tenant_service.py,CURATE_SUPPORT,medium,automated_test,DW-KB-007;DW-KB-010,NO,6c7e5f8c3c3f2742db892c0f9a52686e9ef6226cc447405f98017005c5076afe,4317,Identity/tenant verification.
+withdrawal-fixes-v2.patch,EXCLUDE,none,patch,,NO,cf8b6339743bed2056d96384783a15a0d679669066944a403e1fbc9288ef7131,34760,Historical patch artifact.
+withdrawal-fixes.patch,EXCLUDE,none,patch,,NO,2b35b75a13c377e57dbdcb9fba0f4f5f84079378413f27adde19e7d1c5dabe27,47533,Historical patch artifact.

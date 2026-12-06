@@ -1,0 +1,29 @@
+{
+  "corpus_version": "70807c3d7f4780ceca5dfff385b71ee58b047586c42af4d7dcbebd950cec9456",
+  "manifest_path": "manifests/rag_ingestion_manifest.yaml",
+  "total_documents": 13,
+  "total_passages": 208,
+  "root_passages": 13,
+  "passages_ge_150": 142,
+  "passages_ge_250": 81,
+  "sdlc01_eligible_ge250_nonroot": 55,
+  "sdlc01_optional_150_249_nonroot": 44,
+  "sdlc01_prohibited_ge250_nonroot": 13,
+  "eligible_by_document": {
+    "DW-KB-001": 4,
+    "DW-KB-002": 6,
+    "DW-KB-003": 4,
+    "DW-KB-004": 6,
+    "DW-KB-007": 3,
+    "DW-KB-008": 2,
+    "DW-KB-009": 6,
+    "DW-KB-010": 3,
+    "DW-KB-011": 2,
+    "DW-SDD-001": 19
+  },
+  "prohibited_by_document": {
+    "DW-KB-005": 5,
+    "DW-KB-006": 4,
+    "DW-KB-012": 4
+  }
+}

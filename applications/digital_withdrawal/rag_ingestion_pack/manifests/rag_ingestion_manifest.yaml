@@ -1,0 +1,381 @@
+manifest_version: '1.0'
+application_id: DIGITAL_WITHDRAWAL
+application_version: release-baseline-2026-09-26
+rag_scope_id: digital_withdrawal
+collection: digital_withdrawal
+profile_file: application_profile/Digital_Withdrawal_Application_Profile_FINAL.yaml
+profile_ingest_into_rag: false
+change_request_ingest_into_baseline_rag: false
+current_zip16_reference_chunking:
+  chunk_size_chars: 900
+  overlap_chars: 140
+  status: reference_only
+documents:
+- ingestion_order: 1
+  enabled: true
+  file: docs/DIGITAL-WITHDRAWAL-APPLICATION-SDD.md
+  collection: digital_withdrawal
+  document_id: DW-SDD-001
+  title: Digital Withdrawal Application SDD - Current-State Prototype Baseline
+  knowledge_category: solution_design
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: canonical_curated
+  source_paths:
+  - README.md
+  - docs/CURRENT-TECHNICAL-BLUEPRINT.md
+  - docs/architecture.puml
+  - docs/business-agent-flow.puml
+  - docs/functional-flow.puml
+  - DEVELOPER-GUIDE.md
+  - backend/app/agents.py
+  - backend/app/orchestrator.py
+  - backend/app/main.py
+  - bff_service/app.py
+  - tenant_service/app.py
+  - backend/app/database.py
+  - backend/app/rag.py
+  - backend/app/security.py
+  - backend/app/mock_executor.py
+  - frontend/src/main.jsx
+  - RELEASE-AUDIT-2026-09-26.md
+  content_sha256: 29d883a1f3742987f11096d5570fef6feaadb78162555750d8b666a1b6fb8f46
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 2
+  enabled: true
+  file: knowledge/DW-KB-001_business_context_and_capabilities.md
+  collection: digital_withdrawal
+  document_id: DW-KB-001
+  title: Digital Withdrawal Business Context and Capabilities
+  knowledge_category: business_context
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - README.md
+  - backend/seed/digital_withdrawal_knowledge.md
+  - DEVELOPER-GUIDE.md
+  - artifacts/Digital_Withdrawal_Solution_Design.docx
+  - backend/app/orchestrator.py
+  - frontend/src/main.jsx
+  content_sha256: bf2b109f1fa08c22f22f36bf41dfe4717e8140d60ab18f9d076848d4cf81b40c
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 3
+  enabled: true
+  file: knowledge/DW-KB-002_business_workflow_and_state_model.md
+  collection: digital_withdrawal
+  document_id: DW-KB-002
+  title: Digital Withdrawal Business Workflow and State Model
+  knowledge_category: business_workflow
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - docs/business-agent-flow.puml
+  - docs/functional-flow.puml
+  - backend/app/orchestrator.py
+  - backend/app/agents.py
+  - backend/app/main.py
+  - backend/app/mock_executor.py
+  - FUNCTIONAL-REMEDIATION-2026-09-25.md
+  - FUNCTIONAL-REMEDIATION-2026-09-26.md
+  - TEST-REPORT-2026-09-16.md
+  content_sha256: a34e9f69d12ff4bf746c49f3d908862f960cadda78cc1a20a10d2b8b51245f59
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 4
+  enabled: true
+  file: knowledge/DW-KB-003_business_agent_colony.md
+  collection: digital_withdrawal
+  document_id: DW-KB-003
+  title: Digital Withdrawal 16-Agent Business Colony
+  knowledge_category: business_agents
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  canonicality: curated
+  source_paths:
+  - backend/app/agents.py
+  - backend/app/orchestrator.py
+  - DEVELOPER-GUIDE.md
+  - DEMO_TEST_CASES.md
+  - TEST-REPORT-2026-09-16.md
+  - artifacts/Digital_Withdrawal_Solution_Design.docx
+  content_sha256: 6083765a75a5480652774972e32acf87d9324d57b127b16b36a91f148a149573
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 5
+  enabled: true
+  file: knowledge/DW-KB-004_architecture_components_and_deployment.md
+  collection: digital_withdrawal
+  document_id: DW-KB-004
+  title: Digital Withdrawal Architecture, Components and Deployment
+  knowledge_category: architecture
+  consumer_agents:
+  - SDLC-01
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - README.md
+  - docs/CURRENT-TECHNICAL-BLUEPRINT.md
+  - docs/architecture.puml
+  - DEVELOPER-GUIDE.md
+  - bff_service/app.py
+  - tenant_service/app.py
+  - backend/app/main.py
+  - docker-compose.yml
+  - Dockerfile
+  - frontend/package.json
+  - requirements.txt
+  - docs/adr/0001-production-persistence.md
+  content_sha256: a5d01971845cb7f1ae94624aa650f54219332dc899ed3acb167fafb1bf7f6cd9
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 6
+  enabled: true
+  file: knowledge/DW-KB-005_api_and_interface_contracts.md
+  collection: digital_withdrawal
+  document_id: DW-KB-005
+  title: Digital Withdrawal API and Interface Contracts
+  knowledge_category: api_interfaces
+  consumer_agents:
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - DEVELOPER-GUIDE.md
+  - backend/app/main.py
+  - bff_service/app.py
+  - tenant_service/app.py
+  - frontend/src/gateway.js
+  - backend/app/models.py
+  - backend/app/orchestrator.py
+  - backend/app/mock_executor.py
+  content_sha256: 936c2fc0828c0a3bec5e7b33b92f40212c14d0f080389f7d374d94a9245942e1
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 7
+  enabled: true
+  file: knowledge/DW-KB-006_data_persistence_and_audit.md
+  collection: digital_withdrawal
+  document_id: DW-KB-006
+  title: Digital Withdrawal Data, Persistence and Audit Model
+  knowledge_category: data_persistence
+  consumer_agents:
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  canonicality: curated
+  source_paths:
+  - backend/app/database.py
+  - tenant_service/app.py
+  - bff_service/app.py
+  - backend/app/orchestrator.py
+  - backend/app/mock_executor.py
+  - backend/app/reports.py
+  - backend/app/runtime.py
+  - docs/adr/0001-production-persistence.md
+  - backend/app/main.py
+  content_sha256: b3bb6db7a2a48a93d5d87ea648fbcf8c1693a183ca619a625ae95481ece2fb55
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 8
+  enabled: true
+  file: knowledge/DW-KB-007_security_identity_tenancy_governance.md
+  collection: digital_withdrawal
+  document_id: DW-KB-007
+  title: Digital Withdrawal Security, Identity, Tenancy and Governance
+  knowledge_category: security_governance
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - backend/app/security.py
+  - bff_service/app.py
+  - tenant_service/app.py
+  - backend/app/main.py
+  - backend/app/runtime.py
+  - README.md
+  - DEVELOPER-GUIDE.md
+  - backend/app/mock_executor.py
+  - DEFECT-REMEDIATION.md
+  - REMEDIATION-2026-09-24.md
+  - FUNCTIONAL-REMEDIATION-2026-09-26.md
+  content_sha256: 30b70eba8baf0a685a0d243222db0a15522cf3fe528f5d7405fd66cd3442ac0b
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 9
+  enabled: true
+  file: knowledge/DW-KB-008_rag_evidence_and_llm_behavior.md
+  collection: digital_withdrawal
+  document_id: DW-KB-008
+  title: Digital Withdrawal RAG, Evidence and LLM Behavior
+  knowledge_category: rag_evidence
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - backend/app/rag.py
+  - backend/app/llm.py
+  - backend/app/agents.py
+  - backend/app/orchestrator.py
+  - backend/app/main.py
+  - backend/seed/digital_withdrawal_knowledge.md
+  - DEMO_TEST_CASES.md
+  - REMEDIATION-2026-09-24.md
+  - FUNCTIONAL-REMEDIATION-2026-09-25.md
+  - TEST-REPORT-2026-09-16.md
+  content_sha256: 4e81729f5f403d2e5dfde0104da0d235f7c6158408950f6ec0c3b53929c8c04e
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 10
+  enabled: true
+  file: knowledge/DW-KB-009_frontend_personas_and_journeys.md
+  collection: digital_withdrawal
+  document_id: DW-KB-009
+  title: Digital Withdrawal Frontend Personas and User Journeys
+  knowledge_category: frontend_ux
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - frontend/src/main.jsx
+  - frontend/src/gateway.js
+  - bff_service/app.py
+  - backend/app/main.py
+  - tenant_service/app.py
+  - docs/functional-flow.puml
+  - FUNCTIONAL-REMEDIATION-2026-09-25.md
+  - FUNCTIONAL-REMEDIATION-2026-09-26.md
+  - RELEASE-AUDIT-2026-09-26.md
+  content_sha256: f0251c3216eceb9ff36cb842f0f404467dac5f9016de3ec56617802146b4204b
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 11
+  enabled: true
+  file: knowledge/DW-KB-011_business_rules_and_constraints.md
+  collection: digital_withdrawal
+  document_id: DW-KB-011
+  title: Digital Withdrawal Business Rules, Controls and Constraints
+  knowledge_category: business_rules
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  canonicality: curated
+  source_paths:
+  - backend/app/agents.py
+  - backend/app/models.py
+  - backend/app/orchestrator.py
+  - backend/app/main.py
+  - backend/seed/digital_withdrawal_knowledge.md
+  - backend/app/mock_executor.py
+  - TEST-REPORT-2026-09-16.md
+  - FUNCTIONAL-REMEDIATION-2026-09-26.md
+  content_sha256: 9500c870728e00f87e01afc37e9826765690466e0f7fcaa3304d85dff74cc649
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 12
+  enabled: true
+  file: knowledge/DW-KB-012_nonfunctional_and_production_boundaries.md
+  collection: digital_withdrawal
+  document_id: DW-KB-012
+  title: Digital Withdrawal Non-Functional Requirements and Production Boundaries
+  knowledge_category: nfr_constraints
+  consumer_agents:
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - README.md
+  - DEVELOPER-GUIDE.md
+  - docs/adr/0001-production-persistence.md
+  - CODE-REVIEW.md
+  - docs/CURRENT-TECHNICAL-BLUEPRINT.md
+  - RELEASE-AUDIT-2026-09-26.md
+  - docker-compose.yml
+  - bff_service/app.py
+  - backend/app/runtime.py
+  content_sha256: 4c9b47388ab09a92cceb83bb6547b7b06928a8141f9bbcdd145da2154c9feeda
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 13
+  enabled: true
+  file: knowledge/DW-KB-010_acceptance_and_current_state_evidence.md
+  collection: digital_withdrawal
+  document_id: DW-KB-010
+  title: Digital Withdrawal Current-State Acceptance and Verification Evidence
+  knowledge_category: acceptance_evidence
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: supporting_curated
+  source_paths:
+  - RELEASE-AUDIT-2026-09-26.md
+  - DEMO_TEST_CASES.md
+  - TEST-REPORT-2026-09-16.md
+  - CUSTOMER-MANUAL-ACCEPTANCE-TESTS.md
+  - CODE-REVIEW.md
+  - DEFECT-REMEDIATION.md
+  - REMEDIATION-2026-09-24.md
+  - FUNCTIONAL-REMEDIATION-2026-09-25.md
+  - FUNCTIONAL-REMEDIATION-2026-09-26.md
+  content_sha256: a2ede5e733672eea7df5d74c39bac23f05e102198d453b1e4a027df06dcec1f4
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+- ingestion_order: 14
+  enabled: true
+  file: docs/DIGITAL-WITHDRAWAL-APPLICATION-SDD.md
+  collection: digital_withdrawal
+  document_id: DIGITAL-WITHDRAWAL-APPLICATION-SDD
+  title: Digital Withdrawal Application Sdd
+  knowledge_category: solution_design
+  module_id: solution_design
+  version: '1'
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - uploaded:DIGITAL-WITHDRAWAL-APPLICATION-SDD.md
+  content_sha256: 29d883a1f3742987f11096d5570fef6feaadb78162555750d8b666a1b6fb8f46
+  sensitivity: synthetic_or_masked
+  synthetic_only: true

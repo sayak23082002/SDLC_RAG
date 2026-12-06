@@ -1,0 +1,118 @@
+# Digital Withdrawal Business Application Profile
+# Release 1 generic SDLC framework reference profile
+# Intended consumers: SDLC-01 through SDLC-05
+# Status: Final prototype baseline for Release 1 implementation
+#
+# Scope rule:
+# - This profile describes the Digital Withdrawal BUSINESS APPLICATION only.
+# - Legacy/hard-wired SDLC-framework implementation content in the ZIP is not part of this application profile.
+# - Detailed agent-specific application knowledge belongs in the shared application RAG, not in this profile.
+
+application_profile:
+  application_id: "DIGITAL_WITHDRAWAL"
+  application_name: "Cortex Digital Withdrawal"
+
+  # The repository does not expose one unified application semantic version.
+  # The 26-Sep-2026 audited repository state is therefore used as the prototype baseline identifier.
+  application_version: "release-baseline-2026-09-26"
+
+  business_purpose: >
+    Provide a governed, tenant-aware digital full-withdrawal capability for
+    retirement / superannuation full-withdrawal scenarios. The application coordinates
+    specialist checks, deterministic policy controls, evidence retrieval,
+    human approval where required, mock-only fulfilment, reconciliation,
+    communication and auditable completion. The bundled implementation is
+    a controlled reference/sandbox solution and does not move real funds.
+
+  business_capabilities:
+    - "Withdrawal request intake, case creation and duplicate-request control"
+    - "Eligibility and condition-of-release validation"
+    - "Identity assurance and tax-detail completeness checks"
+    - "Destination-account ownership, balance and restricted-holding validation"
+    - "Effective-date calculation and protected risk-signal routing"
+    - "Deterministic policy decisioning with human review for exceptions"
+    - "Idempotent mock-only withdrawal execution behind an approval gate"
+    - "Completion verification, reconciliation and outcome communication"
+    - "Governed evidence retrieval, reasoning traceability and hash-chained audit"
+    - "Tenant- and role-scoped member, administrator and approver journeys"
+
+  architecture_summary: >
+    Four-service browser-facing reference architecture comprising a React/Vite
+    user interface, FastAPI BFF/middleware, FastAPI tenant identity service and
+    FastAPI Withdrawal API/orchestration service. The Withdrawal API coordinates
+    a 16-agent business colony (AG-00 through AG-15), deterministic
+    eligibility/risk/decision controls, optional LLM-enriched reasoning,
+    application evidence retrieval, human approval, a mock-only executor and
+    tenant-scoped persistence/audit. Browser identity tokens are retained
+    server-side by the BFF. Local SQLite stores support the prototype/sandbox
+    baseline.
+
+  technology_stack:
+    - "React 19.3 + Vite 8.2"
+    - "Python 3.12"
+    - "FastAPI + Uvicorn for BFF, Withdrawal API and Tenant Identity Service"
+    - "SQLite with WAL mode for local/AVD application, tenant and session persistence"
+    - "Pydantic / pydantic-settings for API models and configuration"
+    - "PyJWT for signed tenant/user identity tokens"
+    - "HTTPX for internal service calls and optional external LLM calls"
+    - "Evidence-bound local RAG with document chunking and semantic/lexical retrieval"
+    - "Optional Azure OpenAI or OpenAI-compatible LLM with deterministic fallback"
+    - "Docker Compose and PowerShell/command launchers for sandbox/AVD execution"
+
+  major_interfaces:
+    - "Browser UI <-> BFF: HTTP and WebSocket using an HttpOnly browser session"
+    - "BFF <-> Tenant Identity Service: login, registration, refresh, logout and identity context"
+    - "BFF <-> Withdrawal API: signed user JWT, internal service token and request/correlation ID"
+    - "Withdrawal API <-> Tenant Identity Service: token introspection/revocation and member-account context"
+    - "Withdrawal API <-> Application RAG: governed document ingestion, search, preview and evidence retrieval"
+    - "Withdrawal Orchestrator <-> 16-agent business colony (AG-00 orchestrator + AG-01 through AG-15 specialists): masked case facts, accumulated state and scoped evidence"
+    - "Withdrawal Orchestrator <-> Optional LLM provider: evidence-bound explanation/reasoning enrichment"
+    - "Human approval workflow <-> Mock Withdrawal Executor: approved, idempotent, zero-real-funds progression"
+    - "Application services <-> SQLite stores: cases, workflows, approvals, evidence, traces, executions and audit"
+
+  security_context: >
+    Tenant- and role-scoped access is enforced using signed JWT identity,
+    server-side BFF sessions, token introspection/revocation and per-request
+    tenant filtering. Browser mutations are protected by origin/CSRF controls.
+    Approval identity is taken from the authenticated token and a requester
+    cannot approve their own withdrawal. Sensitive identity, tax and bank
+    values are masked/tokenised for prompts, logs and evidence. Prompt-injection
+    patterns and unbounded inputs are rejected before model access. Evidence
+    uploads are role-, type-, size- and tenant-scoped. Audit events are
+    tenant-scoped and SHA-256 hash chained. Deterministic eligibility, risk,
+    approval and execution controls remain authoritative; the bundled executor
+    is mock-only and makes zero real payment calls.
+
+  deployment_context: >
+    Current supported boundary is local development, Windows AVD, controlled
+    demonstration, architecture review, adapter prototyping and customer-sandbox
+    evaluation with synthetic/masked data. The runtime uses four services:
+    React/Vite UI on 5173, BFF on 9000, Withdrawal API on 8000 and Tenant
+    Identity Service on 8100. Docker Compose is also provided. SQLite and durable
+    local BFF sessions are prototype/sandbox persistence only. Production
+    adoption requires enterprise IAM/MFA, managed relational/session stores,
+    private TLS/WAF ingress, managed secrets, external immutable audit/telemetry,
+    approved live source/payment adapters and formal resilience/security controls.
+
+  # Runtime should resolve this from deployment configuration rather than hard-code a workstation path.
+  repository_reference: "${DIGITAL_WITHDRAWAL_REPO_PATH}"
+
+  # Canonical CURRENT-STATE Digital Withdrawal application SDD for the refactored framework.
+  # This document should contain Digital Withdrawal business/application architecture only,
+  # with legacy SDLC-framework-specific content removed before RAG ingestion.
+  sdd_reference: "docs/DIGITAL-WITHDRAWAL-APPLICATION-SDD.md"
+
+  # To-be logical application scope for the refactored framework.
+  # Current ZIP RAG implementation scopes data primarily by tenant_id + collection.
+  rag_scope_id: "digital_withdrawal"
+
+  rag_source_types:
+    - "Current-state Digital Withdrawal solution design and technical architecture"
+    - "Business operating model, domain rules and 16-agent business-colony definitions"
+    - "Architecture, business-agent and functional-flow diagrams"
+    - "API, BFF, tenant-identity, orchestration and interface specifications"
+    - "Application data models, persistence schema and audit model"
+    - "Security, IAM, tenancy, approval and governance controls"
+    - "RAG/evidence retrieval behavior and governed source metadata"
+    - "Backend and frontend application source-code evidence required for impact/design analysis"
+    - "Approved business acceptance evidence required for current-state impact/design analysis"

@@ -1,0 +1,281 @@
+manifest_version: '1.0'
+application_id: MWCMS_REF
+application_version: 1.0.0-reference
+rag_scope_id: member_withdrawal_case_management
+collection: member_withdrawal
+profile_ingest_into_rag: false
+change_request_ingest_into_baseline_rag: false
+documents:
+- ingestion_order: 1
+  enabled: true
+  file: knowledge/MW-KB-001_business_context.md
+  collection: member_withdrawal
+  document_id: MW-KB-001
+  title: Member and review business operating model
+  knowledge_category: business_context
+  module_id: business_context
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-001_business_context.md
+  content_sha256: c021b62ec9fcf39cf9beafeb276cef512d878ac03bf6f065f3864721f9de4ec6
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 2
+  enabled: true
+  file: knowledge/MW-KB-002_state_workflow.md
+  collection: member_withdrawal
+  document_id: MW-KB-002
+  title: Case workflow and state controls
+  knowledge_category: business_workflow
+  module_id: business_workflow
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-002_state_workflow.md
+  content_sha256: 59845a729bf43be9dc27069d42ff8551b8870e1c00fa9633039e807a4a7b0fbf
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 3
+  enabled: true
+  file: knowledge/MW-KB-003_nomination_requirements.md
+  collection: member_withdrawal
+  document_id: MW-KB-003
+  title: Optional beneficiary nomination business specification
+  knowledge_category: business_rules
+  module_id: business_rules
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-003_nomination_requirements.md
+  content_sha256: b133c6963866f4492aba15326c8347d5254fd0fe6c991106fc1adad5ba3c884d
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: proposed_change
+- ingestion_order: 4
+  enabled: true
+  file: knowledge/MW-KB-004_reason_requirements.md
+  collection: member_withdrawal
+  document_id: MW-KB-004
+  title: Withdrawal reason field specification
+  knowledge_category: business_rules
+  module_id: business_rules
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-004_reason_requirements.md
+  content_sha256: ab1b92b4816f87211f92611b1bba27b55d9a5cf20a2407e98120fdf009b27ae2
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: proposed_change
+- ingestion_order: 5
+  enabled: true
+  file: knowledge/MW-KB-005_document_requirements.md
+  collection: member_withdrawal
+  document_id: MW-KB-005
+  title: Supporting document upload and category specification
+  knowledge_category: evidence_workflow
+  module_id: evidence_workflow
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-005_document_requirements.md
+  content_sha256: d9a0d8c386e381dc3d7d865ae3656e427a475dd0985e5b710452f8fc3b782740
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: proposed_change
+- ingestion_order: 6
+  enabled: true
+  file: knowledge/MW-KB-006_architecture.md
+  collection: member_withdrawal
+  document_id: MW-KB-006
+  title: Classical two-tier logical system architecture
+  knowledge_category: solution_design
+  module_id: solution_design
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: canonical_curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-006_architecture.md
+  content_sha256: 3b507fc87572b958f96b19f8a93c73eebda339bb7a0add22649cb3a733034518
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 7
+  enabled: true
+  file: knowledge/MW-KB-007_interfaces.md
+  collection: member_withdrawal
+  document_id: MW-KB-007
+  title: HTTP controller contracts and error semantics
+  knowledge_category: api_contracts
+  module_id: api_contracts
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-007_interfaces.md
+  content_sha256: 5c2d89a74affe47e0a819363d8a96588fc45556ec37658c7d7095c6c21a4ee13
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 8
+  enabled: true
+  file: knowledge/MW-KB-008_data.md
+  collection: member_withdrawal
+  document_id: MW-KB-008
+  title: Relational persistence and immutable submission snapshot
+  knowledge_category: data_model
+  module_id: data_model
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  canonicality: canonical_curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-008_data.md
+  content_sha256: e1b03b74b584a2c946b3e9575e2ff62350b3363a75381cc06ea2740a252e3a59
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 9
+  enabled: true
+  file: knowledge/MW-KB-009_security.md
+  collection: member_withdrawal
+  document_id: MW-KB-009
+  title: Identity, tenancy, role and four-eyes security
+  knowledge_category: security
+  module_id: security
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-009_security.md
+  content_sha256: 0119dfab61709e4ce5230c98d16c93546a10bcea57d1227f1c3e365f51b1ef4c
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 10
+  enabled: true
+  file: knowledge/MW-KB-010_frontend.md
+  collection: member_withdrawal
+  document_id: MW-KB-010
+  title: Member and reviewer interface behaviour
+  knowledge_category: frontend_journeys
+  module_id: frontend_journeys
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-02
+  - SDLC-03
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-010_frontend.md
+  content_sha256: 432659dfedded40803cfb840d66394f31bbb837e1e21a975b66d4b70fc2ba126
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 11
+  enabled: true
+  file: knowledge/MW-KB-011_operations.md
+  collection: member_withdrawal
+  document_id: MW-KB-011
+  title: Nonfunctional and deployment reference boundaries
+  knowledge_category: nonfunctional
+  module_id: nonfunctional
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-011_operations.md
+  content_sha256: 4a725cff17cd7800e361c2dd97f8da7a8558f7fc00dcae603e9d3a830870f2e1
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 12
+  enabled: true
+  file: knowledge/MW-KB-012_acceptance.md
+  collection: member_withdrawal
+  document_id: MW-KB-012
+  title: Functional, security and audit acceptance cases
+  knowledge_category: acceptance
+  module_id: acceptance
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-01
+  - SDLC-02
+  - SDLC-03
+  - SDLC-04
+  - SDLC-05
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-012_acceptance.md
+  content_sha256: 6bbd7de29a6c0543ac191903fe2a3f23369c876ebe84e6cac97f758b92aee9f5
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline
+- ingestion_order: 13
+  enabled: true
+  file: knowledge/MW-KB-013_mock_fulfilment.md
+  collection: member_withdrawal
+  document_id: MW-KB-013
+  title: Deterministic simulated fulfilment and reconciliation
+  knowledge_category: operations
+  module_id: operations
+  version: 1.0.0
+  consumer_agents:
+  - SDLC-03
+  - SDLC-04
+  canonicality: curated
+  source_paths:
+  - 04_Knowledge_Corpus/MW-KB-013_mock_fulfilment.md
+  content_sha256: ccf89ec43fa3847a057ad372cf231764fb9452e8975e8a0b1b9dce66fc6f6757
+  sensitivity: synthetic_or_masked
+  synthetic_only: true
+  source_status: reference_baseline

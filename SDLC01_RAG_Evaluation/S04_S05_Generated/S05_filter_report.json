@@ -1,0 +1,21 @@
+{
+  "planned": 27,
+  "generated": 27,
+  "by_type": {
+    "single": 12,
+    "paraphrase": 4,
+    "identifier": 3,
+    "multi": 4,
+    "broad": 2,
+    "long_cr": 2
+  },
+  "validation_failures": [],
+  "filter_pass": true,
+  "judgement_status": "not_performed",
+  "human_review_status": "not_performed",
+  "pilot_status": "awaiting_human_review",
+  "generation_method": "manual_chatgpt_in_conversation",
+  "actual_api_model_call_count": 0,
+  "discard_rate_not_claimed": true,
+  "prompt_variations": "Adapted from guide v1; source-grounding and query-format checks performed; no fabricated LLM API ledger"
+}
